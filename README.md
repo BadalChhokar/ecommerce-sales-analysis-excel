@@ -37,6 +37,7 @@ The project breaks down complex data into main analytical pillars:
 ## 📂 Project structure
 The repository consists of modular files, each serving a specific visualization need:
 ```
+
 ├── datasets
 │   └── Ecommerce Sales Analysis.xlsx
 ├── images
